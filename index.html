@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sumayya EP - Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+.hero p{
+    font-size:1.1rem;
+    color:#cbd5e1;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    margin-top:25px;
+    border-radius:18px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.section-title{
+    color:#38bdf8;
+    margin-bottom:15px;
+    font-size:1.5rem;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#38bdf8;
+    color:#0f172a;
+    padding:10px 15px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.info p{
+    margin:8px 0;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:#0f172a;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:white;
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#94a3b8;
+    font-size:0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <section class="hero">
+        <h1>Sumayya EP</h1>
+        <p>EEE Diploma Student | Future Electrical Engineer</p>
+
+        <button onclick="showMessage()">Click Me</button>
+    </section>
+
+    <div class="card">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            Hi, I am Sumayya from Tanur, Kerala. 
+            I am currently studying Diploma in Electrical and Electronics Engineering 
+            at SSM Polytechnic College, Tirur.
+            I enjoy listening to music, travelling, and learning practical electrical works.
+        </p>
+    </div>
+
+    <div class="card info">
+        <h2 class="section-title">Personal Info</h2>
+
+        <p><strong>Location:</strong> Tanur, Kerala</p>
+        <p><strong>Course:</strong> Diploma in Electrical & Electronics Engineering</p>
+        <p><strong>Year:</strong> 2nd Year</p>
+        <p><strong>College:</strong> SSM Polytechnic College, Tirur</p>
+        <p><strong>Certificate:</strong> G-Tech Computer Basic Certificate</p>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills">
+            <div class="skill">Electrical Basics</div>
+            <div class="skill">Circuit Connection</div>
+            <div class="skill">Arduino Basics</div>
+            <div class="skill">Computer Basics</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Practical Learning</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">Career Goal</h2>
+
+        <p>
+            My ambition is to complete my diploma and build a successful career 
+            in the electrical and electronics field with strong practical skills.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">Contact</h2>
+
+        <p><strong>Email:</strong> sumayyaep95@gmail.com</p>
+        <p><strong>Phone:</strong> 8921880158</p>
+    </div>
+
+    <div class="footer">
+        <p>Made with ❤️ by Sumayya EP</p>
+    </div>
+
+</div>
+
+<script>
+function showMessage(){
+    alert("Welcome to Sumayya EP's Portfolio Website!");
+}
+</script>
+
+</body>
+</html>
